@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security &amp; Trust Policy | Keystone Intelligence Global</title>
+  <meta name="description" content="Security Policy, Cryptographic Standards, DuitNow EMVCo Payment Integrity, and Responsible Vulnerability Disclosure (RFC 9116) for Keystone Intelligence Global.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="/keystone_icon.svg">
+  <link rel="canonical" href="https://www.keystoneinsights.org/security-policy.html">
+  <style>
+    :root {
+      --bg: #FAF9F5;
+      --card-bg: #FFFFFF;
+      --primary: #1A1A18;
+      --accent: #8C7851;
+      --muted: #5C5C56;
+      --border: #E5E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 4px 20px -4px rgba(0,0,0,0.05);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .brand-domain { color: var(--accent); }
+    .nav-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 0.9rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .back-btn:hover { border-color: var(--primary); }
+    h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+    .last-updated {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    h2 { font-size: 1.15rem; font-weight: 700; margin-top: 1.8rem; margin-bottom: 0.6rem; color: var(--primary); }
+    p, ul { color: #33332F; font-size: 0.94rem; margin-bottom: 1rem; }
+    ul { padding-left: 1.4rem; }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--accent); text-decoration: underline; }
+    .callout {
+      margin-top: 1.5rem;
+      padding: 1.25rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.85rem; }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="brand-title">KEYSTONE <span class="brand-domain">INTELLIGENCE GLOBAL</span></div>
+        <div style="font-size: 0.72rem; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase;">
+          Security, Cryptographic Trust &amp; Disclosure
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a href="/privacy-policy.html" class="back-btn">Privacy Policy</a>
+        <a href="/" class="back-btn">&larr; Back to Overview</a>
+      </div>
+    </header>
+
+    <main>
+      <h1>Security &amp; Trust Policy</h1>
+      <div class="last-updated">Effective &amp; Last Updated: December 8, 2026 · RFC 9116 Aligned</div>
+
+      <p>
+        Security and verifiable corporate identity sit at the core of the Keystone ecosystem. This Security Policy describes our cryptographic verification posture, web transport controls, payment rail verification practices, and responsible vulnerability disclosure process across <strong>www.keystoneinsights.org</strong>.
+      </p>
+
+      <h2>1. Verifiable Corporate &amp; Cryptographic Identity</h2>
+      <p>Counterparties can independently verify our legal entities and technical affiliations through public authoritative registries:</p>
+      <ul>
+        <li><strong>Keystone Intelligence Global (Malaysia):</strong> LEI <span class="mono">9845002B58DDDM991E21</span> · SSM <span class="mono">202603209774 (PG0591671-U)</span></li>
+        <li><strong>Keystone Digital Sdn Bhd (Malaysia):</strong> LEI <span class="mono">9845002F2J91D9A94779</span> · SSM <span class="mono">202601031998 (1694093-U)</span></li>
+        <li><strong>Keystone Insights Corp (Delaware, USA):</strong> LEI <span class="mono">254900MUEU3Z26I2OM74</span> · GS1 US GLN <span class="mono">1200202857269</span> · SAP Ariba <span class="mono">BNO-100000187850630</span></li>
+        <li><strong>Standards &amp; Consortia:</strong> PKI Consortium (<a href="https://pkic.org/members/keystoneinsights/" target="_blank" rel="noopener noreferrer">pkic.org/members/keystoneinsights</a>), Cloud Signature Consortium (Associate Member), OpenID Foundation, and Unicode Consortium.</li>
+      </ul>
+
+      <h2>2. Web Application &amp; Transport Security</h2>
+      <ul>
+        <li><strong>Encrypted Transport:</strong> All public traffic to <code>www.keystoneinsights.org</code> is protected in transit via modern HTTPS / TLS with edge DDoS protection via Cloudflare.</li>
+        <li><strong>Zero Client-Side Secret Exposure:</strong> No API keys, signing private keys, or database credentials are embedded in client bundles.</li>
+        <li><strong>Non-Custodial Client Execution:</strong> Interactive utilities on this site — including the Dynamic DuitNow QR builder — execute deterministically in your browser without collecting sensitive financial credentials.</li>
+      </ul>
+
+      <h2>3. DuitNow EMVCo Payment Rail Verification</h2>
+      <p>
+        Our Dynamic Payment Gateway generates PayNet Malaysia National QR (EMVCo) strings bound exclusively to Keystone Digital Sdn Bhd's verified merchant account (<span class="mono">KEYSTONEDIGITAL · PayNet MID MDN17868178432850565 · ISO 4217 MYR 458</span>) with an ISO/IEC 13239 CRC-16/CCITT-FALSE integrity checksum. Before authorizing any transfer inside your banking or eWallet application, always confirm that the recipient name displayed by your bank is <strong>KEYSTONEDIGITAL</strong>.
+      </p>
+
+      <h2>4. Responsible Vulnerability Disclosure (RFC 9116)</h2>
+      <p>
+        We welcome good-faith security research. If you discover a security vulnerability affecting any Keystone domain, certificate, or public endpoint, please report it responsibly before public disclosure.
+      </p>
+      <ul>
+        <li><strong>Security Contact:</strong> <a href="mailto:owenlim@keystoneinsights.org">owenlim@keystoneinsights.org</a> (Secondary technical contact: <a href="mailto:owenlim@linux.com">owenlim@linux.com</a>)</li>
+        <li><strong>Machine-Readable Policy:</strong> <a href="/.well-known/security.txt">https://www.keystoneinsights.org/.well-known/security.txt</a></li>
+        <li><strong>Response Commitment:</strong> We aim to acknowledge verified security reports within 48 hours and remediate confirmed issues promptly.</li>
+        <li><strong>Scope &amp; Safe Harbor:</strong> Please avoid denial-of-service testing, automated credential stuffing, social engineering, or accessing data belonging to other users. Good-faith reports following these guidelines will not face legal action from Keystone.</li>
+      </ul>
+
+      <div class="callout">
+        <strong>Official Email Domains Only:</strong> Authentic communications from Keystone originate solely from <code>@keystoneinsights.org</code>, <code>@keystonedigital.com.my</code>, <code>@keystoneinsights.us</code>, <code>@keystoneinsights.xyz</code>, or <code>owenlim@linux.com</code>. If you receive suspicious correspondence claiming to represent Keystone, please forward it to <a href="mailto:owenlim@keystoneinsights.org">owenlim@keystoneinsights.org</a> for verification.
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 Keystone Intelligence Global · <a href="/privacy-policy.html">Privacy Policy</a> · <a href="/.well-known/security.txt">security.txt</a> · <a href="/robots.txt">robots.txt</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+<rect width="1080" height="1080" fill="white"/>
+<!-- OK monogram -->
+<path d="M 526.82 324.70 A 145 145 0 1 1 470.30 268.18" fill="none" stroke="#111E3A" stroke-width="34" stroke-linecap="butt"/>
+<!-- K -->
+<path d="M 795 260 L 610 395 L 795 545" fill="none" stroke="#111E3A" stroke-width="44" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/>
+
+<!-- Shuttlecock -->
+<g>
+<!-- feathers -->
+<g fill="#111E3A" stroke="#111E3A" stroke-width="2" stroke-linejoin="round">
+<!-- feather 1 (topmost) -->
+<path d="M 540 275 C 565 240, 590 200, 610 165 L 620 170 C 600 210, 575 250, 552 282 Z"/>
+<!-- feather 2 -->
+<path d="M 552 283 C 580 255, 610 220, 638 190 L 646 200 C 620 232, 590 265, 562 290 Z"/>
+<!-- feather 3 -->
+<path d="M 560 292 C 590 270, 625 245, 658 225 L 662 238 C 632 260, 598 282, 568 300 Z"/>
+<!-- feather 4 -->
+<path d="M 566 302 C 595 290, 630 275, 662 265 L 662 278 C 632 290, 598 303, 572 312 Z"/>
+</g>
+<!-- feather stems -->
+<g stroke="white" stroke-width="1.5" opacity="0.9">
+<line x1="542" y1="278" x2="612" y2="172" />
+<line x1="553" y1="285" x2="640" y2="197" />
+<line x1="561" y1="294" x2="658" y2="232" />
+<line x1="567" y1="304" x2="660" y2="272" />
+</g>
+<!-- cork -->
+<g transform="translate(522 290) rotate(-45)">
+<rect x="-22" y="-28" width="44" height="56" rx="18" fill="#111E3A"/>
+<rect x="-22" y="-28" width="44" height="14" rx="7" fill="#2F7ED2"/>
+</g>
+</g>
+
+<!-- KEYSTONE -->
+<text x="540" y="710" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="500" font-size="118" letter-spacing="22" fill="#111E3A">KEYSTONE</text>
+
+<!-- lines + INSIGHTS.ORG -->
+<line x1="105" y1="785" x2="280" y2="785" stroke="#2F7ED2" stroke-width="2.5"/>
+<line x1="800" y1="785" x2="975" y2="785" stroke="#2F7ED2" stroke-width="2.5"/>
+<text x="540" y="802" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="500" font-size="54" letter-spacing="14" fill="#2F7ED2">INSIGHTS.ORG</text>
+
+<!-- tagline -->
+<text x="540" y="880" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="400" font-size="30" letter-spacing="5.5" fill="#111E3A">INSIGHTS<tspan fill="#2F7ED2" dx="12" dy="0">•</tspan><tspan dx="12" dy="0" fill="#111E3A">INTELLIGENCE</tspan><tspan fill="#2F7ED2" dx="12" dy="0">•</tspan><tspan dx="12" dy="0" fill="#111E3A">IMPACT</tspan></text>
+</svg>
